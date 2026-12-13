@@ -1,0 +1,23 @@
+{
+  "ORD-101": {
+    "item": "Wireless Noise-Canceling Headphones",
+    "price": 199.99,
+    "status": "In Transit",
+    "estimated_delivery": "2026-11-25",
+    "tracking_number": "TRK-8849201"
+  },
+  "ORD-102": {
+    "item": "Mechanical Keyboard",
+    "price": 129.5,
+    "status": "Delivered",
+    "estimated_delivery": "2026-11-18",
+    "tracking_number": "TRK-7731904"
+  },
+  "ORD-103": {
+    "item": "USB-C Multiport Hub",
+    "price": 49.0,
+    "status": "Processing",
+    "estimated_delivery": "2026-11-28",
+    "tracking_number": "Pending"
+  }
+}

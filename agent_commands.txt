@@ -1,0 +1,31 @@
+========================================================
+  TechStore Agentic Customer Service - Command Guide
+========================================================
+
+1. START THE AGENT (Run in VS Code Terminal)
+--------------------------------------------------------
+source .venv/bin/activate && python main.py
+
+
+2. TEST PROMPTS (Type after 'Customer:' appears)
+--------------------------------------------------------
+Test 1 - Order Lookup:
+Where is my order ORD-101?
+
+Test 2 - Automated Refund (Triggers Make.com Refund Route):
+I want a refund for ORD-102 because the keys are stuck. My email is your_real_email@gmail.com
+
+Test 3 - Human Escalation (Triggers Make.com Escalation Route):
+I am very angry, connect me to a human manager right now! My email is your_real_email@gmail.com
+
+
+3. STOP THE AGENT
+--------------------------------------------------------
+exit
+
+
+4. DIRECT MAKE.COM WEBHOOK TEST (Without Gemini API)
+--------------------------------------------------------
+(Make sure you typed 'exit' first so you are back at the terminal '%' prompt)
+
+python -c "from tools import process_refund_via_make, escalate_to_human_via_make; print(process_refund_via_make('ORD-102', 'your_real_email@gmail.com', 'Keys are stuck')); print(escalate_to_human_via_make('your_real_email@gmail.com', 'Customer wants a manager', 'high'))"
